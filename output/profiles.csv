@@ -1,0 +1,4 @@
+canonical_id,full_name,email,phone,title,company,location,skills,sources,confidence
+profile:asha.rao@example.com,Asha Rao,asha.rao@example.com,+15550101,Senior Data Analyst,Eightfold AI,San Francisco California,data modeling;machine learning;python;sql;tableau,employees_csv;linkedin_json;resume_txt,0.9
+profile:jordan.lee@example.com,Jordan Lee,jordan.lee@example.com,+15550102,Software Engineer,Acme Corp,New York New York,aws;python;react;typescript,employees_csv;linkedin_json,0.78
+profile:maria.gomez@example.com,Maria Gomez,maria.gomez@example.com,+15550103,Product Manager,Globex,Seattle Washington,analytics;roadmapping;stakeholder management,employees_csv,0.66

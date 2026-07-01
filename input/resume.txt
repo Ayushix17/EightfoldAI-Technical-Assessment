@@ -1,0 +1,10 @@
+Asha Rao
+Senior Data Analyst
+Email: asha.rao@example.com
+Phone: +1 555 0101
+Location: San Francisco, CA
+Skills: Python, SQL, Tableau, Machine Learning, Data Modeling
+
+Experience:
+- Senior Data Analyst at Eightfold AI
+- Built analytics dashboards and automated data quality reporting.

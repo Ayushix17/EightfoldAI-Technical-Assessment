@@ -1,0 +1,18 @@
+[
+  {
+    "profile_id": "L1001",
+    "name": "Asha Rao",
+    "email": "asha.rao@example.com",
+    "headline": "Senior Data Analyst at Eightfold AI",
+    "location": "San Francisco, California",
+    "skills": ["Python", "SQL", "Tableau", "Machine Learning"]
+  },
+  {
+    "profile_id": "L1002",
+    "name": "Jordan M. Lee",
+    "email": "jordan.lee@example.com",
+    "headline": "Software Engineer",
+    "location": "New York, New York",
+    "skills": ["Python", "React", "AWS", "TypeScript"]
+  }
+]

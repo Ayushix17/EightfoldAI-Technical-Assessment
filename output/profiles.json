@@ -1,0 +1,572 @@
+[
+  {
+    "candidate_id": "candidate:asha.rao@example.com",
+    "full_name": "Asha Rao",
+    "emails": [
+      "asha.rao@example.com"
+    ],
+    "phones": [
+      "+15550101"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Data Analyst at Eightfold AI",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Data Modeling",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "resume_txt",
+            "source_id": "resume",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "Machine Learning",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "linkedin_json",
+            "source_id": "L1001",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "resume_txt",
+            "source_id": "resume",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E001",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "linkedin_json",
+            "source_id": "L1001",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "resume_txt",
+            "source_id": "resume",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E001",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "linkedin_json",
+            "source_id": "L1001",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "resume_txt",
+            "source_id": "resume",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "Tableau",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E001",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "linkedin_json",
+            "source_id": "L1001",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "resume_txt",
+            "source_id": "resume",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "employees_csv",
+        "source_id": "E001",
+        "method": "normalized"
+      },
+      {
+        "field": "emails",
+        "source": "employees_csv",
+        "source_id": "E001",
+        "method": "normalized"
+      },
+      {
+        "field": "phones",
+        "source": "employees_csv",
+        "source_id": "E001",
+        "method": "normalized"
+      },
+      {
+        "field": "title",
+        "source": "employees_csv",
+        "source_id": "E001",
+        "method": "normalized"
+      },
+      {
+        "field": "company",
+        "source": "employees_csv",
+        "source_id": "E001",
+        "method": "normalized"
+      },
+      {
+        "field": "location",
+        "source": "employees_csv",
+        "source_id": "E001",
+        "method": "normalized"
+      },
+      {
+        "field": "skills",
+        "source": "employees_csv",
+        "source_id": "E001",
+        "method": "normalized"
+      },
+      {
+        "field": "links",
+        "source": "employees_csv",
+        "source_id": "E001",
+        "method": "normalized"
+      },
+      {
+        "field": "full_name",
+        "source": "linkedin_json",
+        "source_id": "L1001",
+        "method": "normalized"
+      },
+      {
+        "field": "emails",
+        "source": "linkedin_json",
+        "source_id": "L1001",
+        "method": "normalized"
+      },
+      {
+        "field": "title",
+        "source": "linkedin_json",
+        "source_id": "L1001",
+        "method": "normalized"
+      },
+      {
+        "field": "headline",
+        "source": "linkedin_json",
+        "source_id": "L1001",
+        "method": "normalized"
+      },
+      {
+        "field": "location",
+        "source": "linkedin_json",
+        "source_id": "L1001",
+        "method": "normalized"
+      },
+      {
+        "field": "skills",
+        "source": "linkedin_json",
+        "source_id": "L1001",
+        "method": "normalized"
+      },
+      {
+        "field": "links",
+        "source": "linkedin_json",
+        "source_id": "L1001",
+        "method": "normalized"
+      },
+      {
+        "field": "full_name",
+        "source": "resume_txt",
+        "source_id": "resume",
+        "method": "normalized"
+      },
+      {
+        "field": "emails",
+        "source": "resume_txt",
+        "source_id": "resume",
+        "method": "normalized"
+      },
+      {
+        "field": "phones",
+        "source": "resume_txt",
+        "source_id": "resume",
+        "method": "normalized"
+      },
+      {
+        "field": "title",
+        "source": "resume_txt",
+        "source_id": "resume",
+        "method": "normalized"
+      },
+      {
+        "field": "headline",
+        "source": "resume_txt",
+        "source_id": "resume",
+        "method": "normalized"
+      },
+      {
+        "field": "location",
+        "source": "resume_txt",
+        "source_id": "resume",
+        "method": "normalized"
+      },
+      {
+        "field": "skills",
+        "source": "resume_txt",
+        "source_id": "resume",
+        "method": "normalized"
+      },
+      {
+        "field": "links",
+        "source": "resume_txt",
+        "source_id": "resume",
+        "method": "normalized"
+      }
+    ],
+    "overall_confidence": 0.83
+  },
+  {
+    "candidate_id": "candidate:jordan.lee@example.com",
+    "full_name": "Jordan Lee",
+    "emails": [
+      "jordan.lee@example.com"
+    ],
+    "phones": [
+      "+15550102"
+    ],
+    "location": {
+      "city": "New York",
+      "region": "New York",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Software Engineer",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "AWS",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E002",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "linkedin_json",
+            "source_id": "L1002",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E002",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "linkedin_json",
+            "source_id": "L1002",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E002",
+            "field": "skills",
+            "method": "normalized"
+          },
+          {
+            "source": "linkedin_json",
+            "source_id": "L1002",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "Typescript",
+        "confidence": 0.99,
+        "sources": [
+          {
+            "source": "linkedin_json",
+            "source_id": "L1002",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "employees_csv",
+        "source_id": "E002",
+        "method": "normalized"
+      },
+      {
+        "field": "emails",
+        "source": "employees_csv",
+        "source_id": "E002",
+        "method": "normalized"
+      },
+      {
+        "field": "phones",
+        "source": "employees_csv",
+        "source_id": "E002",
+        "method": "normalized"
+      },
+      {
+        "field": "title",
+        "source": "employees_csv",
+        "source_id": "E002",
+        "method": "normalized"
+      },
+      {
+        "field": "company",
+        "source": "employees_csv",
+        "source_id": "E002",
+        "method": "normalized"
+      },
+      {
+        "field": "location",
+        "source": "employees_csv",
+        "source_id": "E002",
+        "method": "normalized"
+      },
+      {
+        "field": "skills",
+        "source": "employees_csv",
+        "source_id": "E002",
+        "method": "normalized"
+      },
+      {
+        "field": "links",
+        "source": "employees_csv",
+        "source_id": "E002",
+        "method": "normalized"
+      },
+      {
+        "field": "full_name",
+        "source": "linkedin_json",
+        "source_id": "L1002",
+        "method": "normalized"
+      },
+      {
+        "field": "emails",
+        "source": "linkedin_json",
+        "source_id": "L1002",
+        "method": "normalized"
+      },
+      {
+        "field": "title",
+        "source": "linkedin_json",
+        "source_id": "L1002",
+        "method": "normalized"
+      },
+      {
+        "field": "headline",
+        "source": "linkedin_json",
+        "source_id": "L1002",
+        "method": "normalized"
+      },
+      {
+        "field": "location",
+        "source": "linkedin_json",
+        "source_id": "L1002",
+        "method": "normalized"
+      },
+      {
+        "field": "skills",
+        "source": "linkedin_json",
+        "source_id": "L1002",
+        "method": "normalized"
+      },
+      {
+        "field": "links",
+        "source": "linkedin_json",
+        "source_id": "L1002",
+        "method": "normalized"
+      }
+    ],
+    "overall_confidence": 0.79
+  },
+  {
+    "candidate_id": "candidate:maria.gomez@example.com",
+    "full_name": "Maria Gomez",
+    "emails": [
+      "maria.gomez@example.com"
+    ],
+    "phones": [
+      "+15550103"
+    ],
+    "location": {
+      "city": "Seattle",
+      "region": "Washington",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Analytics",
+        "confidence": 0.9,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E003",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "Roadmapping",
+        "confidence": 0.9,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E003",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      },
+      {
+        "name": "Stakeholder Management",
+        "confidence": 0.9,
+        "sources": [
+          {
+            "source": "employees_csv",
+            "source_id": "E003",
+            "field": "skills",
+            "method": "normalized"
+          }
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "employees_csv",
+        "source_id": "E003",
+        "method": "normalized"
+      },
+      {
+        "field": "emails",
+        "source": "employees_csv",
+        "source_id": "E003",
+        "method": "normalized"
+      },
+      {
+        "field": "phones",
+        "source": "employees_csv",
+        "source_id": "E003",
+        "method": "normalized"
+      },
+      {
+        "field": "title",
+        "source": "employees_csv",
+        "source_id": "E003",
+        "method": "normalized"
+      },
+      {
+        "field": "company",
+        "source": "employees_csv",
+        "source_id": "E003",
+        "method": "normalized"
+      },
+      {
+        "field": "location",
+        "source": "employees_csv",
+        "source_id": "E003",
+        "method": "normalized"
+      },
+      {
+        "field": "skills",
+        "source": "employees_csv",
+        "source_id": "E003",
+        "method": "normalized"
+      },
+      {
+        "field": "links",
+        "source": "employees_csv",
+        "source_id": "E003",
+        "method": "normalized"
+      }
+    ],
+    "overall_confidence": 0.69
+  }
+]

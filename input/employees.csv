@@ -1,0 +1,4 @@
+id,first_name,last_name,email,phone,title,company,location,skills
+E001,Asha,Rao,asha.rao@example.com,+1-555-0101,Senior Data Analyst,Eightfold AI,San Francisco CA,"python;sql;tableau"
+E002,Jordan,Lee,jordan.lee@example.com,+1-555-0102,Software Engineer,Acme Corp,New York NY,"python;react;aws"
+E003,Maria,Gomez,maria.gomez@example.com,+1-555-0103,Product Manager,Globex,Seattle WA,"roadmapping;analytics;stakeholder management"
